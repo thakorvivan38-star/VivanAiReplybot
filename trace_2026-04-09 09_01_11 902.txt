@@ -1,0 +1,15 @@
+VersionCode: 3100
+VersionName: 6.0.0
+ColorOS Version: UNKNOW
+Mobile MODEL: CPH2179
+Android Version: 10
+Android API: 29
+getNetworkTypeName: mobile
+WindowWidth And WindowHeight: 720*1456
+WindowDensity:2.0
+System's currenTimeMillis: 1775705471959
+TimeZone: libcore.util.ZoneInfo[id="Asia/Kolkata",mRawOffset=19800000,mEarliestRawOffset=19270000,mUseDst=false,mDstSavings=0,transitions=5]
+
+2026-04-09 09_00_50 706 / SIMS_OppoSimInfoControl : setVolteCallStatus: user change isChecked:false
+2026-04-09 09_00_54 623 / SIMS_OppoSimInfoControl : setVolteCallStatus: user change isChecked:true
+2026-05-17 21_24_39 900 / SIMS_ReceiverHandler : setImsConfig, volteStatus = true
